@@ -1,0 +1,1 @@
+(this.webpackJsonphealaura=this.webpackJsonphealaura||[]).push([[30],{95:function(e,s,n){"use strict";n.r(s),n.d(s,"default",(function(){return r}));n(1);var a=n(78),t=n(0);function r(e){return Object(t.jsx)(t.Fragment,{children:Object(t.jsx)(a.a,{session:e.session,username:e.username,listView:!1})})}}}]);
